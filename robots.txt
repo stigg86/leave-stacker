@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://stigg86.github.io/leave-stacker/sitemap.xml
